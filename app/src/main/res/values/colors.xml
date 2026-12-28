@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pure AMOLED Black palette inspired by Nothing OS -->
+    <color name="amoled_black">#000000</color>
+    <color name="surface_elevated">#0C0C0C</color>
+    <color name="surface_card">#101010</color>
+    <color name="surface_pressed">#1C1C1C</color>
+    <color name="hairline_border">#242424</color>
+    <color name="hairline_subtle">#1A1A1A</color>
+
+    <!-- Minimal White Typography -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9A9A9A</color>
+    <color name="text_tertiary">#666666</color>
+
+    <!-- Nothing Red Accent -->
+    <color name="accent_red">#D71921</color>
+    <color name="accent_red_pressed">#B0141B</color>
+    <color name="accent_red_soft">#26D71921</color>
+
+    <!-- Dot Matrix subtle tones -->
+    <color name="dot_matrix_dim">#1D1D1D</color>
+    <color name="dot_matrix_mid">#2E2E2E</color>
+
+    <!-- Connected state -->
+    <color name="status_online_dot">#FFFFFF</color>
+    <color name="status_online_bg">#19FFFFFF</color>
+    <color name="status_online_stroke">#40FFFFFF</color>
+</resources>

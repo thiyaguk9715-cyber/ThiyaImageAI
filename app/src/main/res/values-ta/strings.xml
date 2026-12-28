@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thiya Image AI</string>
+    <string name="splash_subtitle">ARENA · IMAGE</string>
+    <string name="launching_status">பட அரங்கம் திறக்கப்படுகிறது</string>
+    <string name="offline_badge">இணையம் இல்லை</string>
+    <string name="online_badge">இணையம் இணைந்தது</string>
+    <string name="offline_title">இணைய இணைப்பு இல்லை</string>
+    <string name="offline_message">Arena Image AI-ஐ திறந்து படம் உருவாக்கவும் திருத்தவும் Wi-Fi அல்லது மொபைல் டேட்டாவை இணைக்கவும்.</string>
+    <string name="offline_reconnected_message">இணைய இணைப்பு திரும்பியுள்ளது. திறக்க மீண்டும் முயற்சி செய்க என்பதைத் தட்டவும்.</string>
+    <string name="no_browser_badge">உலாவி தேவை</string>
+    <string name="no_browser_title">உலாவி கிடைக்கவில்லை</string>
+    <string name="no_browser_message">Arena Image AI-ஐ பாதுகாப்பாகத் திறக்க Chrome அல்லது பிற Android உலாவியை நிறுவவும்.</string>
+    <string name="retry">மீண்டும் முயற்சி</string>
+    <string name="retrying">இணைக்கிறது…</string>
+    <string name="logo_content_description">Thiya Image AI கேமரா சின்னம்</string>
+    <string name="offline_icon_content_description">இணைய சிக்னல் இல்லை</string>
+    <string name="target_url_label">arena.ai/image</string>
+</resources>

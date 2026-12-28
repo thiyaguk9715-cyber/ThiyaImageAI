@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ThiyaImageAI.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/amoled_black</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/amoled_black</item>
+        <item name="android:windowSplashScreenBackground">@color/amoled_black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.ThiyaImageAI</item>
+    </style>
+</resources>

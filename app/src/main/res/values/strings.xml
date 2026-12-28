@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thiya Image AI</string>
+    <string name="splash_subtitle">ARENA · IMAGE</string>
+    <string name="launching_status">OPENING IMAGE ARENA</string>
+    <string name="offline_badge">OFFLINE</string>
+    <string name="online_badge">BACK ONLINE</string>
+    <string name="offline_title">No internet connection</string>
+    <string name="offline_message">Connect to Wi-Fi or mobile data to open Arena Image AI directly for generation and editing.</string>
+    <string name="offline_reconnected_message">Connection restored. Tap Retry to open Arena Image AI.</string>
+    <string name="no_browser_badge">BROWSER REQUIRED</string>
+    <string name="no_browser_title">No browser available</string>
+    <string name="no_browser_message">Install Chrome or another Android browser to open Arena Image AI securely with Google Sign-In.</string>
+    <string name="retry">Retry</string>
+    <string name="retrying">Connecting…</string>
+    <string name="logo_content_description">Thiya Image AI camera icon</string>
+    <string name="offline_icon_content_description">No network signal</string>
+    <string name="target_url_label">arena.ai/image</string>
+</resources>
